@@ -369,7 +369,7 @@
 
   <div class="topbar" id="topbar">
     <div class="container">
-      <div class="brand"><span class="mark">20</span>冒险者人格 <small>SBTI</small></div>
+      <div class="brand"><span class="mark">20</span>冒险者人格 <small>MBTI</small></div>
       <button class="mini" id="navStart">开测</button>
     </div>
   </div>
@@ -380,7 +380,7 @@
       <div class="container">
         <div class="hero-grid">
           <div>
-            <span class="badge">SBTI · 不正经但有点准</span>
+            <span class="badge">MBTI · 不正经但有点准</span>
             <h1>你是哪只<br><span class="hl">冒险者</span>？</h1>
             <p class="lead">31 道地城烂题，10 个属性，16 只职业，外加<b>一颗真骰子</b>。<br>答完告诉你，你是队里哪只祸害。</p>
             <div class="hero-actions">
@@ -544,7 +544,7 @@
 
   <footer>
     <div class="container">
-      <span>© 你是哪只冒险者 · 一个不太正经的 SBTI</span>
+      <span>© 你是哪只冒险者 · 一个不太正经的 MBTI</span>
       <span>31 题 · 10 维 · 16 只职业 · 1 次真掷骰</span>
     </div>
   </footer>
@@ -777,7 +777,7 @@ const ARCH = [
   role:'侦察、远程压制，保证队伍不迷路也不断粮。',
   mates:['druid','barbarian'],quote:'「别回头，我在你后面。」'},
  {id:'cleric',sbti:'ESFJ',name:'牧师',en:'CLERIC',nick:'会祷告的锚',w:{fth:3,wis:2,cha:1},p:'dnd-images/cleric_1.jpg',
-  desc:'你管治疗，也管谁跟谁吵架、谁又没吃饭。神给了你法术，队友给了你一堆额外的活。',
+  desc:'你管治疗，也管谁跟谁吵架、谁又没吃饭。神给了你法术，剩下的破事全归你管。',
   strengths:['越乱越稳，手上有光心里有数','记得住每个人的伤和忌口','队伍想散的时候，你一句话能拽住'],
   blind:'把所有人的事都接过来，最后没人问你累不累。',
   role:'治疗、安抚，顺手当队伍的道德刹车。',
@@ -789,7 +789,7 @@ const ARCH = [
   role:'谈交易、办脏事，在规则外找那条能走的路。',
   mates:['rogue','wizard'],quote:'「代价我付，结果归我们。」'},
  {id:'monk',sbti:'INFP',name:'武僧',en:'MONK',nick:'把自己练成武器',w:{dex:3,con:2,fth:1},p:'dnd-images/monk_1.jpg',
-  desc:'话不多，出手轻，落地稳。别人练招式为了赢，你练的是让自己别再跟自己打架。',
+  desc:'平时话少，出手也轻，落地没声。别人练招式为了赢，你练的是让自己别再跟自己打架。',
   strengths:['心静，读得懂对手下一步','不靠装备也能打','忍得住，也放得下'],
   blind:'对自己要求太细，容易把修行过成惩罚。',
   role:'贴身缠斗、打断施法，在最窄的地方站住脚。',
@@ -838,24 +838,24 @@ const DICE_Q = {type:'dice', q:'命运突然插队：掷个 d20。点数你说�
 QS.splice(15, 0, DICE_Q);
 
 const SNARK = {
-  paladin:'嘴上说断后，其实是怕别人抢了这份功劳。',
-  barbarian:'他的计划从来只有两个字：先砸。',
-  wizard:'连遗言都准备了三版，就是不肯先动手。',
-  druid:'跟树能聊一下午，跟队友三句就冷场。',
-  rogue:'信你，但更信自己留的后手。',
-  bard:'谎话说多了，连自己都开始买票。',
-  ranger:'人一多就上树，说是在侦察。',
-  cleric:'全队的情绪垃圾桶，还是带盖的那种。',
-  warlock:'合同从不看小字，出事就说「早有预谋」。',
-  monk:'别人卷天赋，他卷自己，还卷得挺开心。',
-  fighter:'打架不算最强，跑路永远最后一名。',
-  sorcerer:'天赋异禀，主要异在不受控。',
-  artificer:'能修，但修完通常多出三个零件。',
-  bloodhunter:'伤口是他的勋章，也是他的记账本。',
-  necromancer:'朋友不多，但都很安静，也很听话。',
-  gunslinger:'枪法三分，故事七分，剩下九十分靠运气。'
+  paladin:'特别爱替人做主，理由永远是为你好。',
+  barbarian:'战术讨论通常在他把桌子拍裂之后结束。',
+  wizard:'出门前能算三遍，到了门口还要再翻一次书。',
+  druid:'跟树说话比对队友有耐心。',
+  rogue:'总比队伍早进去一步，进去干了什么从来不说。',
+  bard:'嘴里的话一半是编的，剩下一半他自己也记混了。',
+  ranger:'叫不回来吃饭，但每次迷路都靠他。',
+  cleric:'操心所有人的伤，自己熬夜熬到脸白。',
+  warlock:'签字前不看小字，出事后说这是计划里的一环。',
+  monk:'天天打坐，说得像修行，其实就是不想干活。',
+  fighter:'最后一个倒下的人，也是最后知道要撤的人。',
+  sorcerer:'法术威力看心情，心情看今天早饭。',
+  artificer:'修好了，代价是桌上多出三个零件。',
+  bloodhunter:'一身伤还嘴硬，问他疼不疼就说没事。',
+  necromancer:'跟他聊天，三句话就能拐到尸体上。',
+  gunslinger:'开完枪先看周围有没有人鼓掌。'
 };
-const SBTI_NAME = {
+const MBTI_NAME = {
   ISFJ:'守卫者', ESTP:'企业家', INTJ:'建筑师', INFJ:'提倡者',
   ISTP:'鉴赏家', ENFP:'竞选者', ISTJ:'物流师', ESFJ:'执政官',
   ENTJ:'指挥官', INFP:'调停者', ESTJ:'总经理', ESFP:'表演者',
@@ -863,11 +863,11 @@ const SBTI_NAME = {
 };
 const DICE_FLAVOR = [
   {max:3,  text:'这数字，建议原地趴下。'},
-  {max:7,  text:'凑合，够活到下一扇门。'},
-  {max:12, text:'不功不过，命运在打哈欠。'},
-  {max:16, text:'有点东西，但先别急着吹。'},
-  {max:19, text:'今天这手，能吹到下次团灭。'},
-  {max:20, text:'20！截图。以后没这命了。'}
+  {max:7,  text:'还能用，别挑。'},
+  {max:12, text:'普通得很，没什么可吹的。'},
+  {max:16, text:'今天手气不错，先别声张。'},
+  {max:19, text:'够你吹到下次团灭。'},
+  {max:20, text:'20。截图，然后祈祷还有下次。'}
 ];
 
 /* ================= 工具 ================= */
@@ -923,7 +923,7 @@ function renderModal(){
     <div class="mini-card">
       <img loading="lazy" src="${a.p}" alt="${a.name}">
       <div class="mb">
-        <div class="en">${a.en} · ${a.sbti} ${SBTI_NAME[a.sbti]}</div>
+        <div class="en">${a.en} · ${a.sbti} ${MBTI_NAME[a.sbti]}</div>
         <h3>${a.name}</h3>
         <div class="nick">${a.nick}</div>
         <p>${SNARK[a.id]}</p>
@@ -1128,7 +1128,7 @@ function showResult(){
   $('rCap').textContent = '职业卡 · ' + a.name;
   $('rName').textContent = a.name;
   $('rEn').textContent = a.en;
-  $('rSbti').textContent = 'SBTI · ' + a.sbti + ' ' + SBTI_NAME[a.sbti];
+  $('rSbti').textContent = 'MBTI · ' + a.sbti + ' ' + MBTI_NAME[a.sbti];
   $('rNick').textContent = a.nick;
   $('rSnark').innerHTML = '<b>队友锐评：</b>' + SNARK[a.id];
   $('rQuote').textContent = a.quote;
@@ -1183,7 +1183,7 @@ $('copyBtn').addEventListener('click', () => {
   if (!r) return;
   const a = r.best;
   const diceLine = r.dice ? `命运骰掷了 ${r.dice}。` : '';
-  const text = `我的 DND 冒险者原型是「${a.name} · ${a.sbti} ${SBTI_NAME[a.sbti]}」（${r.top3.map(k => DIMS[k].n).join('·')}）。${diceLine}${a.quote}`;
+  const text = `我的 DND 冒险者原型是「${a.name} · ${a.sbti} ${MBTI_NAME[a.sbti]}」（${r.top3.map(k => DIMS[k].n).join('·')}）。${diceLine}${a.quote}`;
   const done = () => {
     $('copyBtn').textContent = '已复制 ✓';
     setTimeout(() => { $('copyBtn').textContent = '复制结果'; }, 1600);
